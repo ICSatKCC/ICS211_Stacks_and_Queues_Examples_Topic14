@@ -5,13 +5,16 @@ import java.io.File;
 import java.io.FileNotFoundException;   
 
 /**
-* Checks for balanced curly braces using a stack.
-* Commandline: compile all sources in the package to target/classes
-* javac -d target/classes src/main/java/stacksandqueues/*.java
-* run the program, passing a filename
-* java -cp target/classes stacksandqueues.BalancedBraces path/to/input.txt
-* @author Lisa Miller modified from W Albritton 
-*/		   
+ * Checks for balanced curly braces using a stack.
+ * Commandline: compile all sources in the package to target/classes
+ * javac -d target/classes src/main/java/stacksandqueues/*.java
+ * run the program, passing a filename
+ * java -cp target/classes stacksandqueues.BalancedBraces path/to/input.txt
+ * For example: java -cp target/classes stacksandqueues.BalancedBraces
+ * src/main/java/stacksandqueues/Node.java
+ * 
+ * @author Lisa Miller modified from W Albritton
+ */		   
 public class BalancedBraces {
    
    /**
